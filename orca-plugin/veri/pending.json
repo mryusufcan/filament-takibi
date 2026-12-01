@@ -1212,5 +1212,35 @@
     "source": "send",
     "label": "Yazıcıya gönderim · Support Mural D without holes_ABS_40g_1h45m.gcode",
     "appliedAt": 1795684235740
+  },
+  {
+    "id": "pf54382cd122c",
+    "t": 1796142609686,
+    "output": "klozet-sifon-ici-kanca_ABS_5g_30m49s.gcode",
+    "gcode": "C:\\Users\\yusuf\\AppData\\Local\\Temp\\.OrcaSlicer.upload.539e-0470-526c-8052",
+    "items": [
+      {
+        "grams": 5.3,
+        "material": "ABS",
+        "color": "#FFFFFF",
+        "preset": "ABS BEYAZ",
+        "vendor": "PORİMA",
+        "spoolId": "smu9ocltcqcxc",
+        "confidence": "high",
+        "presetMatch": true,
+        "candidates": [
+          "smu9ocltcqcxc",
+          "smu9nv64fb0wy",
+          "smu9nvtftp1uy",
+          "smu9ode6susqv",
+          "smul6ojbl6ie0"
+        ]
+      }
+    ],
+    "total": 5.3,
+    "status": "applied",
+    "source": "send",
+    "label": "Yazıcıya gönderim · klozet-sifon-ici-kanca_ABS_5g_30m49s.gcode",
+    "appliedAt": 1796142613766
   }
 ]

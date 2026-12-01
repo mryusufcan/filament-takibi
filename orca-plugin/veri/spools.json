@@ -83,7 +83,7 @@
     "colorName": "BEYAZ",
     "colorHex": "#ffffff",
     "initial": 1000.0,
-    "remaining": 573.9,
+    "remaining": 568.6,
     "spoolWeight": 230.0,
     "price": 0,
     "note": "",
@@ -94,6 +94,12 @@
         "k": "use",
         "g": 40.1,
         "r": 573.9
+      },
+      {
+        "t": 1796142613741,
+        "k": "use",
+        "g": 5.3,
+        "r": 568.6
       }
     ]
   },
