@@ -1273,5 +1273,36 @@
     "status": "pending",
     "source": "send",
     "label": "Yazıcıya gönderim · 3DBenchy_PLA_11g_37m23s.gcode"
+  },
+  {
+    "id": "pe9125eac8ccc",
+    "t": 1796281400561,
+    "output": "Keys Holder 4x_PLA_51g_1h23m.gcode",
+    "gcode": "C:\\Users\\yusuf\\AppData\\Local\\Temp\\.OrcaSlicer.upload.6fb1-cd67-2b33-8f3d",
+    "items": [
+      {
+        "grams": 51.5,
+        "material": "PLA",
+        "color": "#FFFFFF",
+        "preset": "PLA BEYAZ",
+        "vendor": "PORİMA",
+        "spoolId": "smu9nv64fb0wy",
+        "confidence": "low",
+        "candidates": [
+          "smu9nv64fb0wy",
+          "smu9nvtftp1uy",
+          "smu9ocltcqcxc",
+          "smu9nwkt6ec9z",
+          "smu9o2pozwgvp",
+          "smu9o3mxe53o5",
+          "smul6c7r8k92x",
+          "smul6r6ie4qmq"
+        ]
+      }
+    ],
+    "total": 51.5,
+    "status": "pending",
+    "source": "send",
+    "label": "Yazıcıya gönderim · Keys Holder 4x_PLA_51g_1h23m.gcode"
   }
 ]
