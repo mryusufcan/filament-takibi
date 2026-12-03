@@ -1242,5 +1242,36 @@
     "source": "send",
     "label": "Yazıcıya gönderim · klozet-sifon-ici-kanca_ABS_5g_30m49s.gcode",
     "appliedAt": 1796142613766
+  },
+  {
+    "id": "p7316f0505f18",
+    "t": 1796280459198,
+    "output": "3DBenchy_PLA_11g_37m23s.gcode",
+    "gcode": "C:\\Users\\yusuf\\AppData\\Local\\Temp\\.OrcaSlicer.upload.6bd1-069b-950a-577f",
+    "items": [
+      {
+        "grams": 11.1,
+        "material": "PLA",
+        "color": "#FFFFFF",
+        "preset": "PLA BEYAZ",
+        "vendor": "PORİMA",
+        "spoolId": "smu9nv64fb0wy",
+        "confidence": "low",
+        "candidates": [
+          "smu9nv64fb0wy",
+          "smu9nvtftp1uy",
+          "smu9ocltcqcxc",
+          "smu9nwkt6ec9z",
+          "smu9o2pozwgvp",
+          "smu9o3mxe53o5",
+          "smul6c7r8k92x",
+          "smul6r6ie4qmq"
+        ]
+      }
+    ],
+    "total": 11.1,
+    "status": "pending",
+    "source": "send",
+    "label": "Yazıcıya gönderim · 3DBenchy_PLA_11g_37m23s.gcode"
   }
 ]
