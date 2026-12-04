@@ -6,12 +6,19 @@
     "colorName": "BEYAZ",
     "colorHex": "#ffffff",
     "initial": 1000.0,
-    "remaining": 1000.0,
+    "remaining": 988.9,
     "spoolWeight": 230.0,
     "price": 0,
     "note": "",
     "createdAt": 1789900546428,
-    "log": []
+    "log": [
+      {
+        "t": 1796387172963,
+        "k": "use",
+        "g": 11.1,
+        "r": 988.9
+      }
+    ]
   },
   {
     "id": "smu9nvtftp1uy",

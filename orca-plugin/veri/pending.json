@@ -1270,9 +1270,10 @@
       }
     ],
     "total": 11.1,
-    "status": "pending",
+    "status": "applied",
     "source": "send",
-    "label": "Yazıcıya gönderim · 3DBenchy_PLA_11g_37m23s.gcode"
+    "label": "Yazıcıya gönderim · 3DBenchy_PLA_11g_37m23s.gcode",
+    "appliedAt": 1796387172995
   },
   {
     "id": "pe9125eac8ccc",
@@ -1301,7 +1302,7 @@
       }
     ],
     "total": 51.5,
-    "status": "pending",
+    "status": "ignored",
     "source": "send",
     "label": "Yazıcıya gönderim · Keys Holder 4x_PLA_51g_1h23m.gcode"
   }
